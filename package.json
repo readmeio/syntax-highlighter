@@ -62,7 +62,7 @@
     "knip": "^6.10.0",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.62.0",
-    "sass": "^1.89.2",
+    "sass": "^2.3.0",
     "sass-loader": "^13.3.2",
     "style-loader": "^4.0.0",
     "ts-loader": "^9.5.4",
